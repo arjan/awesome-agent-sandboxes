@@ -24,6 +24,7 @@ A curated list of **code-execution sandboxing solutions for AI/LLM agents**.
 - [Runtime](https://withruntime.com) - Firecracker microVMs with pause and wake that keep memory and processes, snapshots and forks, and an MCP server. [SDK](https://github.com/withruntime/runtime).
 - [OmniRun](https://omnirun.io) - Firecracker microVM sandboxes with 250ms boot, desktop GUI control, end-to-end encryption, and TypeScript/Python SDKs.
 - [kosa8](https://kosa8.com) - MicroVM sandboxes with their own kernel, a host-enforced egress allowlist, API keys injected by a host-side broker, and a tamper-evident audit log; on kosa8 Cloud, your own hosts, or a local Mac, Linux or Windows machine.
+- [AgentVMs](https://agentvms.com/?utm_source=awesome-agent-sandboxes-arjan&utm_medium=directory&utm_campaign=listing-kit) - A full cloud computer for each of your AI agents, with its own email address, its own web address and access for your team. Full Linux with root access, files kept between runs, stops when idle and wakes by email, web request or schedule. Early access, opens Jan 12.
 
 ## Self-hosted / Open Source
 
