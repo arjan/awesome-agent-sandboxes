@@ -63,6 +63,7 @@ A curated list of **code-execution sandboxing solutions for AI/LLM agents**.
 - [AgentSandboxes](https://agentsandboxes.fyi) - Index of cloud sandbox providers with source-linked specs, prices and a REST API.
 - [AI Agent Sandbox](https://agentsandbox.net/) - Run agents in-browser with Pyodide.
 - [Browser Use Sandboxes](https://docs.browser-use.com/customize/sandbox/quickstart) - Production browser automation.
+- [BrowserPod](https://browserpod.io/) - A lightweight VM that runs in the browser tab. It boots a Linux-like kernel in WebAssembly and runs Node.js, Rust and C++ applications. It contains a virtual filesystem, multiprocess support and shareable preview URLs.
 - [ComputeSDK](https://www.computesdk.com/) - Universal API across multiple cloud providers with automatic provider detection.
 - [VibeKit](https://docs.vibekit.sh/) - SDK supporting E2B, Daytona, Modal, and other providers.
 - [ViteHub](https://vitehub.dev/docs/agents/sandboxes) - TypeScript sandbox runtime with Cloudflare and Vercel adapters.
