@@ -25,6 +25,21 @@ A curated list of **code-execution sandboxing solutions for AI/LLM agents**.
 - [OmniRun](https://omnirun.io) - Firecracker microVM sandboxes with 250ms boot, desktop GUI control, end-to-end encryption, and TypeScript/Python SDKs.
 - [kosa8](https://kosa8.com) - MicroVM sandboxes with their own kernel, a host-enforced egress allowlist, API keys injected by a host-side broker, and a tamper-evident audit log; on kosa8 Cloud, your own hosts, or a local Mac, Linux or Windows machine.
 - [Buddy Sandboxes](https://buddy.works/docs/sandboxes/introduction) - Persistent Ubuntu VMs for coding agents with sudo, Docker inside, snapshots, public endpoints and no default timeout; Claude Code preinstalled. [SDK](https://github.com/buddy/sandbox-sdk).
+- [briq](https://briq.cloud) - Firecracker microVM sandboxes and the services next to them (Postgres, Redis, any OCI image), with a remote MCP server, REST API, CLI, and TypeScript/Python SDKs.
+- [Sandbox0](https://sandbox0.ai) - Managed cloud computers for AI agents with persistent writable RootFS checkpoints, gVisor isolation, and on-demand compute.
+- [CloudGPU](https://cloudgpu.app/docs/mcp) - GPU machines for agents: an MCP server and CLI that quote, start a GPU, run a command, save the results and destroy the machine, with per-agent keys whose spending limit and expiry are enforced server-side. [MCP server](https://github.com/cloudgpu-app/cloudgpu-mcp).
+- [Sanbox](https://sanbox.cloud/) - Persistent Firecracker microVM computers for agents in EU data centres: the disk survives a stop, with snapshots, forks, warm pools, deny-by-default egress, and secret proxies that keep API keys out of the VM.
+- [LumiCage](https://lumicage.com/) - Firecracker microVM sandboxes in Singapore that serve the E2B API; E2B's SDKs work by setting `E2B_DOMAIN`.
+- [Uremot](https://uremot.com) - Desktop sandboxes for AI agents: containers with a screen, keyboard and mouse, watched live in the browser. Runs on Uremot Cloud (invitation only for now) or on machines you enroll, driven through a hosted MCP server.
+- [Platinum](https://www.platinum.dev/) - Cloud Hypervisor microVM sandboxes that start in 0.6 s (p50), fork a running sandbox, stop and start with memory kept, and mount persistent volumes; TypeScript/Python SDKs, a CLI and an MCP server.
+- [Podway](https://podway.io/agent-computer) - Always-on Linux machine for Claude Code; sessions keep running when your laptop is closed, steered from the official Claude apps. Free to start.
+- [PeerFoundry](https://peerfoundry.ai) - Free beta hosted sandbox for Python and JavaScript with no outbound network, a 30 s run limit, and 1024 MiB of memory per run. Reachable via remote MCP (`https://run.peerfoundry.ai/mcp`), stdio proxy (`npx -y @peerfoundry/mcp`), or HTTP API. No SLA.
+- [Homemade](https://www.homemade.dev/) - Linux VMs in the cloud per project that start from your repo with services running, a preview URL for every port, Claude Code and Codex signed in, and an MCP server and HTTP API; idle VMs sleep and wake where you left them.
+- [Heaven](https://heaven.dev/) - Persistent Linux VMs with root and their own kernel, sharing a pool's CPU and RAM, each with a private HTTPS address; snapshots of disk and running processes to restore or fork, GitHub and API credentials kept outside the VM, an MCP server, and TypeScript/Python/Ruby/Go/Java SDKs.
+- [flockvm](https://flockvm.com) - Managed Firecracker microVMs, one per agent or CI job: SSH with root and Docker, memory-preserving pause/resume, per-second billing, REST API, CLI, and remote MCP server.
+- [InstaBox](https://instabox.sh) - Firecracker microVM cloud computers for Linux, dedicated Apple Silicon macOS, per-second NVIDIA GPUs, and Android 14, with RAM-preserving auto-pause, snapshots/fork, outbound secrets proxy, CLI, Python SDK, and MCP server.
+- [bead](https://bead.run) - Cloud Linux microVMs for AI agents, with an E2B-compatible API, snapshots, forks and pause/resume.
+- [AgentSpaces](https://agent-spaces.eu) - Each agent (Claude Code, Codex or Mistral Vibe) runs in a Linux VM of its own that sleeps when idle and wakes on a message, a schedule or a web request. API keys are injected by a proxy, so they never enter the VM; machines can be forked and checkpointed, and apps are published behind a sign-in portal.
 
 ## Self-hosted / Open Source
 
@@ -58,7 +73,16 @@ A curated list of **code-execution sandboxing solutions for AI/LLM agents**.
 - [SIwithin](https://github.com/metahumansworld/SIwithin) - Runs Claude Code unattended inside a per-run macOS sandbox-exec profile (home folder refused whole), under a true-dollar budget enforced three times, with a sha256 receipt per run.
 - [Mudroom](https://github.com/Kernel-Hunter/mudroom) - macOS app and CLI that runs coding agents in Linux micro-VMs (Apple container) on a copy-on-write clone of the project, behind a network allowlist proxy, with per-hunk diff review before changes are applied.
 - [bashkit4j](https://github.com/tersePrompts/bashkit4j) - In-JVM sandboxed bash: 160+ reimplemented commands on an in-memory VFS, opt-in allowlisted host mounts, zero OS processes — no containers, no VMs (Java 17+).
-- [Sandswap](https://github.com/ChaoyiHuang/sandswap) - Sandswap redefines the microVM by decoupling compute from disk: a microVM acts as pure compute(only the kernel and PID 1 warden), while the agent's rootfs (SandFS) is simply a directory(local or distributed). SandFS is dynamically mounted into the microVM to execute commands with ultra-low latency—~2.3 ms cold and ~0.96 ms warm. Ideally,a single microVM can be reused up to 183 times per second across different AI agents.
+- [Sandswap](https://github.com/ChaoyiHuang/sandswap) - MicroVMs as pure compute: the agent's root filesystem is a local or distributed directory mounted in per command, so one microVM can serve many sandboxes with millisecond latency.
+- [CubePod](https://github.com/cubeplexai/cubepod) - Kubernetes-native Kata microVM sandboxes with persistent root and workspace volumes, warm-pool claims, copy-on-write forks, an egress secret vault, and an E2B-compatible API.
+- [closedbox](https://github.com/nukoe-labs/closedbox) - Runs Claude Code, Codex or any command in a Docker or Podman container whose only exit is an allowlist proxy, with API keys injected by the proxy.
+- [CreateOS Sandbox](https://github.com/NodeOps-app/createos-sandbox) - Open-source (Apache-2.0) server behind CreateOS: Firecracker microVMs with snapshot restore, pause/resume/fork, egress allowlists and WireGuard private networks. Runs on Linux hosts with KVM.
+- [Casama](https://github.com/casama-ai/casama) - Self-hostable AI teammates with Docker computers (optional gVisor) whose route to the internet is an egress proxy that blocks private ranges. Computer image and proxy are open source; the server engine is closed.
+- [PandaStack](https://github.com/pandastack-io/pandastack-ai) - Firecracker microVM sandboxes that restore a baked snapshot on every create instead of keeping a warm pool, with snapshot and fork, hibernate and wake, persistent volumes and managed PostgreSQL. Apache-2.0, also offered as a hosted cloud.
+- [Cleat](https://github.com/cleatdev/cleat) - CLI that runs Claude Code with permissions off in a per-project Docker container, with host credentials kept out by default.
+- [boxfork](https://github.com/mvplab-ai/boxfork) - Self-hosted sandbox service for AI agents: one binary, gVisor-isolated CPU and GPU sandboxes with snapshot, fork and reset. Apache-2.0.
+- [Capka](https://github.com/LyoSU/capka) - Multi-user agent workspace where each chat or project gets its own Docker Linux sandbox and file storage, and the controller talks to Docker only through a socket proxy. AGPL-3.0.
+- [Trustabl Probe](https://github.com/trustabl/agent-network-access-probe) - Runs an agent tool in an OpenShell or Docker sandbox, records the network destinations it reaches, and drafts a least-privilege OpenShell network policy from that evidence.
 
 ## Others
 
@@ -71,6 +95,8 @@ A curated list of **code-execution sandboxing solutions for AI/LLM agents**.
 - [Sandcovery](https://www.sandcovery.com/) - One API for every sandbox provider, routed by :cheapest, :fastest, or :most-reliable.
 - [VibeKit](https://docs.vibekit.sh/) - SDK supporting E2B, Daytona, Modal, and other providers.
 - [ViteHub](https://vitehub.dev/docs/agents/sandboxes) - TypeScript sandbox runtime with Cloudflare and Vercel adapters.
+- [BrowserPod](https://browserpod.io/) - A lightweight VM that runs in the browser tab. It boots a Linux-like kernel in WebAssembly and runs Node.js, Rust and C++ applications. It contains a virtual filesystem, multiprocess support and shareable preview URLs.
+- [Mobilebox](https://mobilebox.dev/) - Cloud Android phones and iPhone/iPad simulators as sandboxes for agents: install and run APKs, read the screen as elements, tap and type over a REST API or hosted MCP server; parked phones keep app data and logins. [MCP server](https://github.com/mobilebox-dev/mobilebox).
 
 ## Contributing
 
