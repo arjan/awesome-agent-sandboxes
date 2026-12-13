@@ -39,7 +39,7 @@ A curated list of **code-execution sandboxing solutions for AI/LLM agents**.
 - [flockvm](https://flockvm.com) - Managed Firecracker microVMs, one per agent or CI job: SSH with root and Docker, memory-preserving pause/resume, per-second billing, REST API, CLI, and remote MCP server.
 - [InstaBox](https://instabox.sh) - Firecracker microVM cloud computers for Linux, dedicated Apple Silicon macOS, per-second NVIDIA GPUs, and Android 14, with RAM-preserving auto-pause, snapshots/fork, outbound secrets proxy, CLI, Python SDK, and MCP server.
 - [bead](https://bead.run) - Cloud Linux microVMs for AI agents, with an E2B-compatible API, snapshots, forks and pause/resume.
-- [AgentSpaces](https://agent-spaces.eu) - Each agent (Claude Code, Codex or Mistral Vibe) runs in a Linux VM of its own that sleeps when idle and wakes on a message, a schedule or a web request. API keys are injected by a proxy, so they never enter the VM; machines can be forked and checkpointed, and apps are published behind a sign-in portal.
+- [AgentSpaces](https://agent-spaces.eu) - Each agent (Claude Code, Codex or Mistral Vibe) runs in a Firecracker microVM of its own that sleeps when idle and wakes on a message, a schedule or a web request. API keys are injected by a proxy, so they never enter the VM; machines can be forked and checkpointed, and apps are published behind a sign-in portal.
 
 ## Self-hosted / Open Source
 
