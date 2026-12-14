@@ -3,7 +3,7 @@
 Thanks for suggesting an addition! To keep the list useful:
 
 - **Agent sandboxes only.** Tools that run AI/LLM agents or the code they write in isolation. General-purpose infrastructure without anything agent-specific doesn't fit.
-- **One line per entry**, at the end of the right section:
+- **One line per entry**, in its section in alphabetical order by name (ignoring case):
   `- [Name](https://link) - What it is and what sets it apart, in one sentence.`
 - **Sections:** *Cloud* for hosted services, *Self-hosted / Open Source* for software you run yourself, *Others* for browser sandboxes, SDKs and routers across providers, and indexes.
 - **Plain links.** No tracking parameters (`utm_`, `ref=`, ...) and no shortened URLs.
