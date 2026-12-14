@@ -91,6 +91,7 @@ A curated list of **code-execution sandboxing solutions for AI/LLM agents**.
 - [BrowserPod](https://browserpod.io/) - A lightweight VM that runs in the browser tab. It boots a Linux-like kernel in WebAssembly and runs Node.js, Rust and C++ applications. It contains a virtual filesystem, multiprocess support and shareable preview URLs.
 - [Cloudbrowser](https://cloudbrowser.tv/) - Hosted Chrome workspaces for agents, with browser-scoped CDP access, Live View, and saved profiles that survive pause and resume.
 - [ComputeSDK](https://www.computesdk.com/) - Universal API across multiple cloud providers with automatic provider detection.
+- [ESNC](https://esnc.me/docs/sandboxes) - Routes agent tasks across providers to isolated Linux containers, nested Docker VMs and persistent Chrome sessions via REST or MCP.
 - [Mobilebox](https://mobilebox.dev/) - Cloud Android phones and iPhone/iPad simulators as sandboxes for agents: install and run APKs, read the screen as elements, tap and type over a REST API or hosted MCP server; parked phones keep app data and logins. [MCP server](https://github.com/mobilebox-dev/mobilebox).
 - [Sandcovery](https://www.sandcovery.com/) - One API for every sandbox provider, routed by :cheapest, :fastest, or :most-reliable.
 - [VibeKit](https://docs.vibekit.sh/) - SDK supporting E2B, Daytona, Modal, and other providers.
