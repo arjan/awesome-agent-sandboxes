@@ -81,6 +81,7 @@ A curated list of **code-execution sandboxing solutions for AI/LLM agents**.
 - [Capka](https://github.com/LyoSU/capka) - Multi-user agent workspace where each chat or project gets its own Docker Linux sandbox and file storage, and the controller talks to Docker only through a socket proxy. AGPL-3.0.
 - [Trustabl Probe](https://github.com/trustabl/agent-network-access-probe) - Runs an agent tool in an OpenShell or Docker sandbox, records the network destinations it reaches, and drafts a least-privilege OpenShell network policy from that evidence.
 - [TartarOS](https://github.com/carlostapiacl/tartaros) - Local sandbox for coding agents (Claude Code, Codex or any command) on macOS and Linux: keeps secrets out of reach and network on an allowlist, with a test for every claim that you can run yourself.
+- [keyless-agent](https://github.com/yashgupta-11/keyless-agent) - Runs a coding agent under macOS Seatbelt or Linux bubblewrap with placeholder API keys in its environment, while a local HTTPS proxy outside the sandbox inserts the real keys only for each key's scoped hosts; the sandbox keeps the agent out of the key vault rather than isolating the whole machine.
 
 ## Others
 
