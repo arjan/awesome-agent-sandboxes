@@ -4,7 +4,7 @@ A curated list of **code-execution sandboxing solutions for AI/LLM agents**.
 
 ## Cloud
 
-- [AgentSpaces](https://agent-spaces.eu) - Each agent (Claude Code, Codex or Mistral Vibe) runs in a Firecracker microVM of its own that sleeps when idle and wakes on a message, a schedule or a web request. API keys are injected by a proxy, so they never enter the VM; machines can be forked and checkpointed, and apps are published behind a sign-in portal.
+- [AgentSpaces](https://agent-spaces.eu) - Your project is the constant. AI agents evolve. Switch between Mistral Vibe, Claude Code, and Codex in the same workspace, keep your code in Git, and deploy your apps with built-in hosting.
 - [bead](https://bead.run) - Cloud Linux microVMs for AI agents, with an E2B-compatible API, snapshots, forks and pause/resume.
 - [BlueRock Agent Sandbox](https://www.bluerock.io/) - Commercial sandbox with full MCP visibility and action-level tracing.
 - [BoxCompute](https://boxcompute.ai) - Full Linux VMs on KubeVirt, hosted in Malaysia, with root access, an HTTP API, CLI and TypeScript/Python SDKs.
