@@ -15,6 +15,7 @@ A curated list of **code-execution sandboxing solutions for AI/LLM agents**.
 - [Deno Sandboxes](https://docs.deno.com/sandbox/) - Millisecond boot times.
 - [Depot Sandboxes](https://depot.dev/docs/sandboxes/overview) - Linux microVMs for coding agents with Docker inside, 2 to 64 vCPUs on x86-64 or ARM64, snapshots, a 24-hour maximum lifetime and a Node.js SDK.
 - [E2B](https://github.com/e2b-dev/E2B) - Open-source cloud runtime with Linux OS and SDK support.
+- [Eased](https://eased.ai) - Private Linux sandboxes for AI agents with root access and more than 50 templates (coding agents, runtimes, and browsers with a live view a person can take over); they sleep when idle and wake where they left off, with private HTTPS links to ports, an HTTP API and an [MCP server](https://github.com/easedai/eased-mcp).
 - [exe.dev](https://exe.dev/) - 2-second Ubuntu VMs for coding agents.
 - [flockvm](https://flockvm.com) - Managed Firecracker microVMs, one per agent or CI job: SSH with root and Docker, memory-preserving pause/resume, per-second billing, REST API, CLI, and remote MCP server.
 - [Heaven](https://heaven.dev/) - Persistent Linux VMs with root and their own kernel, sharing a pool's CPU and RAM, each with a private HTTPS address; snapshots of disk and running processes to restore or fork, GitHub and API credentials kept outside the VM, an MCP server, and TypeScript/Python/Ruby/Go/Java SDKs.
