@@ -4,6 +4,7 @@ A curated list of **code-execution sandboxing solutions for AI/LLM agents**.
 
 ## Cloud
 
+- [Agent37](https://www.agent37.com) - Persistent cloud sandboxes and full Linux VMs with their own kernel, Docker and a desktop (up to 8 vCPU and 64 GB), that sleep when idle and wake on the next request, with backups and a plain HTTPS/JSON API.
 - [AgentSpaces](https://agent-spaces.eu) - Your project is the constant. AI agents evolve. Switch between Mistral Vibe, Claude Code, and Codex in the same workspace, keep your code in Git, and deploy your apps with built-in hosting.
 - [bead](https://bead.run) - Cloud Linux microVMs for AI agents, with an E2B-compatible API, snapshots, forks and pause/resume.
 - [BlueRock Agent Sandbox](https://www.bluerock.io/) - Commercial sandbox with full MCP visibility and action-level tracing.
