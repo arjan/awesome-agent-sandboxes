@@ -66,7 +66,7 @@ A curated list of **code-execution sandboxing solutions for AI/LLM agents**.
 - [Daytona](https://www.daytona.io/docs/en/sandboxes/) - Open-source infrastructure with SDK/CLI.
 - [Enclave](https://github.com/agentfront/enclave) - JavaScript sandbox preventing code injection and prototype pollution.
 - [Fence](https://github.com/fencesandbox/fence) - Lightweight CLI sandbox with network and filesystem restrictions using OS-native tools.
-- [FinShield](https://github.com/finogeeks/finsafe) - Drop-in sandbox that runs existing AI agents and their tools under OS-native controls: AppContainer on Windows, Seatbelt on macOS and bubblewrap on Linux, with configured file, process and Windows desktop limits. Free Personal Edition; core engine source is private.
+- [FinShield](https://github.com/finogeeks/finsafe) - OS-native sandbox (AppContainer, Seatbelt, bubblewrap) for existing AI agents and their tools; proprietary, free Personal Edition.
 - [Flintlock](https://github.com/liquidmetal-dev/flintlock) - MicroVM lifecycle management backed by containerd for building higher-level solutions.
 - [keyless-agent](https://github.com/yashgupta-11/keyless-agent) - Runs a coding agent under macOS Seatbelt or Linux bubblewrap with placeholder API keys in its environment, while a local HTTPS proxy outside the sandbox inserts the real keys only for each key's scoped hosts; the sandbox keeps the agent out of the key vault rather than isolating the whole machine.
 - [Kubernetes Agent Sandbox](https://github.com/kubernetes-sigs/agent-sandbox) - Kubernetes APIs with pluggable isolation backends (gVisor/Kata) for secure agent workloads at scale.
