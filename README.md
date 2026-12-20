@@ -7,6 +7,8 @@ A curated list of **code-execution sandboxing solutions for AI/LLM agents**.
 - [Agent37](https://www.agent37.com) - Persistent cloud sandboxes and full Linux VMs with their own kernel, Docker and a desktop (up to 8 vCPU and 64 GB), that sleep when idle and wake on the next request, with backups and a plain HTTPS/JSON API.
 - [AgentSpaces](https://agent-spaces.eu) - Your project is the constant. AI agents evolve. Switch between Mistral Vibe, Claude Code, and Codex in the same workspace, keep your code in Git, and deploy your apps with built-in hosting.
 - [bead](https://bead.run) - Cloud Linux microVMs for AI agents, with an E2B-compatible API, snapshots, forks and pause/resume.
+- [Beam](https://docs.beam.cloud/v2/sandbox/overview) - Disposable sandboxes for agent code with CPUs, GPUs and snapshots; its runtime is open source (AGPL-3.0).
+- [Blaxel](https://docs.blaxel.ai/Sandboxes/Overview) - MicroVM sandboxes that resume in about 25 ms, with snapshotted filesystems and dedicated outbound IPs; acquired by Baseten in 2026.
 - [BlinkVM](https://blinkvm.dev/sandboxes/) - Firecracker microVM sandboxes for AI agents with an E2B-compatible API, pause/resume and an MCP server; the engine is open source (AGPL-3.0) and self-hostable.
 - [BlueRock Agent Sandbox](https://www.bluerock.io/) - Commercial sandbox with full MCP visibility and action-level tracing.
 - [BoxCompute](https://boxcompute.ai) - Full Linux VMs on KubeVirt, hosted in Malaysia, with root access, an HTTP API, CLI and TypeScript/Python SDKs.
@@ -21,6 +23,7 @@ A curated list of **code-execution sandboxing solutions for AI/LLM agents**.
 - [Eurobase](https://eurobase.dev/docs/sandboxes) - Linux VMs in the EU for coding agents, with shell and file access and 30 days of file retention after stop.
 - [exe.dev](https://exe.dev/) - 2-second Ubuntu VMs for coding agents.
 - [flockvm](https://flockvm.com) - Managed Firecracker microVMs, one per agent or CI job: SSH with root and Docker, memory-preserving pause/resume, per-second billing, REST API, CLI, and remote MCP server.
+- [Freestyle](https://www.freestyle.sh/) - Full Linux VMs for AI agents that can be forked while running, memory included, with Docker and nested VMs inside.
 - [Heaven](https://heaven.dev/) - Persistent Linux VMs with root and their own kernel, sharing a pool's CPU and RAM, each with a private HTTPS address; snapshots of disk and running processes to restore or fork, GitHub and API credentials kept outside the VM, an MCP server, and TypeScript/Python/Ruby/Go/Java SDKs.
 - [Homemade](https://www.homemade.dev/) - Linux VMs in the cloud per project that start from your repo with services running, a preview URL for every port, Claude Code and Codex signed in, and an MCP server and HTTP API; idle VMs sleep and wake where you left them.
 - [InstaBox](https://instabox.sh) - Firecracker microVM cloud computers for Linux, dedicated Apple Silicon macOS, per-second NVIDIA GPUs, and Android 14, with RAM-preserving auto-pause, snapshots/fork, outbound secrets proxy, CLI, Python SDK, and MCP server.
@@ -29,12 +32,15 @@ A curated list of **code-execution sandboxing solutions for AI/LLM agents**.
 - [LumiCage](https://lumicage.com/) - Firecracker microVM sandboxes in Singapore that serve the E2B API; E2B's SDKs work by setting `E2B_DOMAIN`.
 - [Luxor Agent Cloud](https://luxor.ai/products/sandbox) - Formerly Tenki Sandbox. Hardware-isolated Linux VMs with warm-start sessions, snapshot/fork, and multi-language SDKs.
 - [Modal Sandboxes](https://modal.com/docs/guide/sandboxes) - Programmatic sandboxes at massive scale with sub-second startup, snapshotting, and fine-grained networking controls.
+- [Morph Cloud](https://cloud.morph.so/web/) - VMs for AI agents with instant snapshot and branching of running environments.
+- [Northflank Sandboxes](https://northflank.com/product/sandboxes) - MicroVM or gVisor sandboxes for untrusted code, on Northflank or in your own cloud, with GPUs available.
 - [Novita Sandbox](https://novita.ai/docs/guides/sandbox-agent-runtime-introduction) - Agent deployment framework with SDK decorators and one-click configuration.
 - [OmniRun](https://omnirun.io) - Firecracker microVM sandboxes with 250ms boot, desktop GUI control, end-to-end encryption, and TypeScript/Python SDKs.
 - [PC Place](https://pc.place) - Always-on Linux VMs for agents (QEMU/KVM via Incus, each with its own kernel) with a desktop a person can watch and take over, SSH, public HTTPS ports, pause/resume, fork and E2B-, Daytona-, Vercel Sandbox- and Modal-compatible APIs (their SDKs work by setting `E2B_DOMAIN`, `DAYTONA_API_URL`, `VERCEL_SANDBOX_API_URL` or `MODAL_SERVER_URL`); a free 1 GB starter VM comes from one API call with no signup.
 - [PeerFoundry](https://peerfoundry.ai) - Free beta hosted sandbox for Python and JavaScript with no outbound network, a 30 s run limit, and 1024 MiB of memory per run. Reachable via remote MCP (`https://run.peerfoundry.ai/mcp`), stdio proxy (`npx -y @peerfoundry/mcp`), or HTTP API. No SLA.
 - [Platinum](https://www.platinum.dev/) - Cloud Hypervisor microVM sandboxes that start in 0.6 s (p50), fork a running sandbox, stop and start with memory kept, and mount persistent volumes; TypeScript/Python SDKs, a CLI and an MCP server.
 - [Podway](https://podway.io/agent-computer) - Always-on Linux machine for Claude Code; sessions keep running when your laptop is closed, steered from the official Claude apps. Free to start.
+- [Riza](https://riza.io/) - Code-execution API on a WebAssembly runtime that starts in under 10 ms, with a self-hosted option.
 - [Runloop](https://www.runloop.ai/) - Fast devboxes with snapshots and repo connections.
 - [Runtime](https://withruntime.com) - Firecracker microVMs with pause and wake that keep memory and processes, snapshots and forks, and an MCP server. [SDK](https://github.com/withruntime/runtime).
 - [Sanbox](https://sanbox.cloud/) - Persistent Firecracker microVM computers for agents in EU data centres: the disk survives a stop, with snapshots, forks, warm pools, deny-by-default egress, and secret proxies that keep API keys out of the VM.
