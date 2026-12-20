@@ -88,6 +88,7 @@ A curated list of **code-execution sandboxing solutions for AI/LLM agents**.
 - [TartarOS](https://github.com/carlostapiacl/tartaros) - Local sandbox for coding agents (Claude Code, Codex or any command) on macOS and Linux: keeps secrets out of reach and network on an allowlist, with a test for every claim that you can run yourself.
 - [tiny](https://github.com/tiny-systems/tiny) - Runs the real Claude Code and Codex CLIs as pods on your own Kubernetes, with no git or cloud credentials in the pod, a hostname egress allow-list, and human-gated actions.
 - [Trustabl Probe](https://github.com/trustabl/agent-network-access-probe) - Runs an agent tool in an OpenShell or Docker sandbox, records the network destinations it reaches, and drafts a least-privilege OpenShell network policy from that evidence.
+- [WinBelt](https://github.com/LexianLix/WinBelt) - Windows-native AppContainer sandbox and Rust runtime for coding agents, with snapshot rollback.
 - [yolo-cage](https://github.com/borenstein/yolo-cage) - Anti-exfiltration sandbox (archived).
 - [Yolobox](https://github.com/finbarr/yolobox) - Docker containers protecting home directory.
 
