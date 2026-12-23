@@ -101,6 +101,7 @@ A curated list of **code-execution sandboxing solutions for AI/LLM agents**.
 
 ## Others
 
+- [Agent Runtimes Guide](https://agentruntimesguide.com/) - Benchmark tables for 12 hosted agent sandboxes (start time alone and in a burst of 10, resume after a pause, snapshot restore, a fixed build job and hourly price at 2 vCPU and 4 GiB), using AIMultiple's published results for 11 providers and Platinum's own run of the same method, with each number linked to its source.
 - [Agents.one Playground](https://agents.one/playground) - Upload Python agents and share public playground links for zero-install testing.
 - [AgentSandboxes](https://agentsandboxes.fyi) - Index of cloud sandbox providers with source-linked specs, prices and a REST API.
 - [Browser Use Sandboxes](https://docs.browser-use.com/customize/sandbox/quickstart) - Production browser automation.
