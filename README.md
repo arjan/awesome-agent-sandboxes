@@ -78,6 +78,7 @@ A curated list of **code-execution sandboxing solutions for AI/LLM agents**.
 - [Fence](https://github.com/fencesandbox/fence) - Lightweight CLI sandbox with network and filesystem restrictions using OS-native tools.
 - [FinShield](https://github.com/finogeeks/finsafe) - OS-native sandbox (AppContainer, Seatbelt, bubblewrap) for existing AI agents and their tools; proprietary, free Personal Edition.
 - [Flintlock](https://github.com/liquidmetal-dev/flintlock) - MicroVM lifecycle management backed by containerd for building higher-level solutions.
+- [Glut](https://github.com/axiomata-labs/glut) - A coding agent in Rust for any model: every command runs in an OS sandbox, file changes can be undone, and several agents work in one window.
 - [keyless-agent](https://github.com/yashgupta-11/keyless-agent) - Runs a coding agent under macOS Seatbelt or Linux bubblewrap with placeholder API keys in its environment, while a local HTTPS proxy outside the sandbox inserts the real keys only for each key's scoped hosts; the sandbox keeps the agent out of the key vault rather than isolating the whole machine.
 - [Kubernetes Agent Sandbox](https://github.com/kubernetes-sigs/agent-sandbox) - Kubernetes APIs with pluggable isolation backends (gVisor/Kata) for secure agent workloads at scale.
 - [Landrun](https://github.com/Zouuup/landrun) - Landlock-based sandboxing without root.
