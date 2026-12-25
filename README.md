@@ -43,6 +43,7 @@ A curated list of **code-execution sandboxing solutions for AI/LLM agents**.
 - [Riza](https://riza.io/) - Code-execution API on a WebAssembly runtime that starts in under 10 ms, with a self-hosted option.
 - [Runloop](https://www.runloop.ai/) - Fast devboxes with snapshots and repo connections.
 - [Runtime](https://withruntime.com) - Firecracker microVMs with pause and wake that keep memory and processes, snapshots and forks, and an MCP server. [SDK](https://github.com/withruntime/runtime).
+- [Rush](https://getrush.ai) - Runs Claude Code, Codex or OpenCode with each run in its own sandbox with a desktop and browser, started by API, a remote MCP server or a schedule.
 - [Sanbox](https://sanbox.cloud/) - Persistent Firecracker microVM computers for agents in EU data centres: the disk survives a stop, with snapshots, forks, warm pools, deny-by-default egress, and secret proxies that keep API keys out of the VM.
 - [Sandbox as a Service](https://sandbox-as-a-service.com/) - Full cloud VMs rather than microVMs: 24-hour sessions with no subscription tier, public preview URLs that open no inbound port on the sandbox, and per-second billing. REST API and [MCP server](https://github.com/fstandhartinger/sandbox-as-a-service-mcp).
 - [Sandbox0](https://sandbox0.ai) - Managed cloud computers for AI agents with persistent writable RootFS checkpoints, gVisor isolation, and on-demand compute.
