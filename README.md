@@ -19,6 +19,7 @@ A curated list of **code-execution sandboxing solutions for AI/LLM agents**.
 - [CreateOS](https://createos.sh) - MicroVMs with pause-to-snapshot, fork-based branching, and private overlay networking for multi-agent systems. [SDK](https://github.com/NodeOps-app/createos-sandbox-sdk).
 - [Deno Sandboxes](https://docs.deno.com/sandbox/) - Millisecond boot times.
 - [Depot Sandboxes](https://depot.dev/docs/sandboxes/overview) - Linux microVMs for coding agents with Docker inside, 2 to 64 vCPUs on x86-64 or ARM64, snapshots, a 24-hour maximum lifetime and a Node.js SDK.
+- [Drive9](https://github.com/mem9-ai/drive9) - Runs agent commands in a fresh sandbox with `drive9 exec --fresh` and lets agents stage file edits in separate layers before merging them into a persistent workspace.
 - [E2B](https://github.com/e2b-dev/E2B) - Open-source cloud runtime with Linux OS and SDK support.
 - [Eased](https://eased.ai) - Private Linux sandboxes for AI agents with root access and more than 50 templates (coding agents, runtimes, and browsers with a live view a person can take over); they sleep when idle and wake where they left off, with private HTTPS links to ports, an HTTP API and an [MCP server](https://github.com/easedai/eased-mcp).
 - [Eurobase](https://eurobase.dev/docs/sandboxes) - Linux VMs in the EU for coding agents, with shell and file access and 30 days of file retention after stop.
