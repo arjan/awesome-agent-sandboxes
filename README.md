@@ -41,6 +41,7 @@ A curated list of **code-execution sandboxing solutions for AI/LLM agents**.
 - [PeerFoundry](https://peerfoundry.ai) - Free beta hosted sandbox for Python and JavaScript with no outbound network, a 30 s run limit, and 1024 MiB of memory per run. Reachable via remote MCP (`https://run.peerfoundry.ai/mcp`), stdio proxy (`npx -y @peerfoundry/mcp`), or HTTP API. No SLA.
 - [Platinum](https://www.platinum.dev/) - Cloud Hypervisor microVM sandboxes that start in 0.6 s (p50), fork a running sandbox, stop and start with memory kept, and mount persistent volumes; TypeScript/Python SDKs, a CLI and an MCP server.
 - [Podway](https://podway.io/agent-computer) - Always-on Linux machine for Claude Code; sessions keep running when your laptop is closed, steered from the official Claude apps. Free to start.
+- [Quiet Robot Sandboxes](https://www.quietrobot.ai/sandboxes) - Linux microVMs for AI agents that start in about 0.5 s and resume in about 0.5 s with memory kept, with outbound network rules, an MCP server and commands that can wait for a person's approval.
 - [Riza](https://riza.io/) - Code-execution API on a WebAssembly runtime that starts in under 10 ms, with a self-hosted option.
 - [Runloop](https://www.runloop.ai/) - Fast devboxes with snapshots and repo connections.
 - [Runtime](https://withruntime.com) - Firecracker microVMs with pause and wake that keep memory and processes, snapshots and forks, and an MCP server. [SDK](https://github.com/withruntime/runtime).
