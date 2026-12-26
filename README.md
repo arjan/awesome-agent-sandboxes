@@ -51,6 +51,7 @@ A curated list of **code-execution sandboxing solutions for AI/LLM agents**.
 - [shellbox.dev](https://shellbox.dev/) - SSH-accessible Linux boxes.
 - [Sprites](https://fly.io/sprites/) - Persistent Firecracker VMs with exec sessions and checkpoint/restore capabilities.
 - [TestMu Embody](https://www.testmuai.com/embody/) - Leases Linux and macOS VMs, iOS Simulators, Android emulators, and real iPhones and Android phones to agents over a hosted MCP server; each machine is wiped when its lease ends.
+- [Uno](https://uno.place/sandboxes/) - Firecracker microVMs for AI agents combining ephemeral Instant VMs (including a keyless air-gapped 30-minute guest sandbox API with `egress_policy: "deny"`) and persistent Linux computers that sleep with memory preserved and wake on incoming requests, plus a hosted [MCP server](https://github.com/bladerz01/uno-mcp).
 - [Uremot](https://uremot.com) - Desktop sandboxes for AI agents: containers with a screen, keyboard and mouse, watched live in the browser. Runs on Uremot Cloud (invitation only for now) or on machines you enroll, driven through a hosted MCP server.
 - [YepCode Run](https://yepcode.io/) - Serverless JavaScript/Python execution with enterprise-grade sandboxing.
 
