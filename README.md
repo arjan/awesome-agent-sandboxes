@@ -17,6 +17,7 @@ A curated list of **code-execution sandboxing solutions for AI/LLM agents**.
 - [Buddy Sandboxes](https://buddy.works/docs/sandboxes/introduction) - Persistent Ubuntu VMs for coding agents with sudo, Docker inside, snapshots, public endpoints and no default timeout; Claude Code preinstalled. [SDK](https://github.com/buddy/sandbox-sdk).
 - [CloudGPU](https://cloudgpu.app/docs/mcp) - GPU machines for agents: an MCP server and CLI that quote, start a GPU, run a command, save the results and destroy the machine, with per-agent keys whose spending limit and expiry are enforced server-side. [MCP server](https://github.com/cloudgpu-app/cloudgpu-mcp).
 - [CreateOS](https://createos.sh) - MicroVMs with pause-to-snapshot, fork-based branching, and private overlay networking for multi-agent systems. [SDK](https://github.com/NodeOps-app/createos-sandbox-sdk).
+- [Cubicle](https://cubicle.sh) - Full Linux VMs on KVM, each with its own kernel, root and a desktop, that can pause when idle with memory kept and wake on the next request, with forks, memory snapshots, SSH, an HTTP API, a CLI and a TypeScript SDK.
 - [Deno Sandboxes](https://docs.deno.com/sandbox/) - Millisecond boot times.
 - [Depot Sandboxes](https://depot.dev/docs/sandboxes/overview) - Linux microVMs for coding agents with Docker inside, 2 to 64 vCPUs on x86-64 or ARM64, snapshots, a 24-hour maximum lifetime and a Node.js SDK.
 - [E2B](https://github.com/e2b-dev/E2B) - Open-source cloud runtime with Linux OS and SDK support.
