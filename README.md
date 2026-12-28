@@ -103,6 +103,7 @@ A curated list of **code-execution sandboxing solutions for AI/LLM agents**.
 - [SandboxAI](https://github.com/substratusai/sandboxai) - Multi-cloud infrastructure for AI-generated code.
 - [Sandboxer](https://github.com/ammmir/sandboxer) - Forkable server for LLMs and agents.
 - [Sandswap](https://github.com/ChaoyiHuang/sandswap) - MicroVMs as pure compute: the agent's root filesystem is a local or distributed directory mounted in per command, so one microVM can serve many sandboxes with millisecond latency.
+- [ScrutifAI](https://github.com/scrutifai/scrutifai) - Gives each agent a Docker container with a full Linux desktop on your own Windows or Linux PC, controlled over MCP or REST and watched live in a web app. AGPL-3.0, early version.
 - [SIwithin](https://github.com/metahumansworld/SIwithin) - Runs Claude Code unattended inside a per-run macOS sandbox-exec profile (home folder refused whole), under a true-dollar budget enforced three times, with a sha256 receipt per run.
 - [superlite cloud](https://github.com/iha2/superlite-cloud) - Self-hosted server that runs Claude Code, Codex, Gemini CLI or Cursor tasks, each in its own Docker or Podman container, and returns the result as a git branch, with REST and MCP APIs.
 - [TartarOS](https://github.com/carlostapiacl/tartaros) - Local sandbox for coding agents (Claude Code, Codex or any command) on macOS and Linux: keeps secrets out of reach and network on an allowlist, with a test for every claim that you can run yourself.
