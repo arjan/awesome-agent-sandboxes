@@ -92,6 +92,7 @@ A curated list of **code-execution sandboxing solutions for AI/LLM agents**.
 - [LibreSBX](https://github.com/lirazsiri/libresbx) - Runs Claude Code, Codex and OpenCode in persistent local Microsandbox microVMs with private Git copies and fetches guest commits as remote-tracking branches for review.
 - [mantrap](https://github.com/arynull/mantrap) - Local-first CLI that runs untrusted agent commands in a deny-by-default bubblewrap sandbox on Linux: only listed paths are visible, network is off, the environment is cleared except allowlisted variables, with approval gates and a tamper-evident audit log; it refuses to run if the sandbox cannot be enforced.
 - [Microsandbox](https://github.com/superradcompany/microsandbox) - Self-hosted with VM-level isolation and under 200ms boot times.
+- [Mnemosyne](https://github.com/malkafen/mnemosyne) - Runs agent-written tests over SSH in disposable libvirt/KVM guests, each with a fresh QCOW2 overlay and a cloud-init seed.
 - [Mudroom](https://github.com/Kernel-Hunter/mudroom) - macOS app and CLI that runs coding agents in Linux micro-VMs (Apple container) on a copy-on-write clone of the project, behind a network allowlist proxy, with per-hunk diff review before changes are applied.
 - [nono](https://huggingface.co/blog/lukehinds/nono-agent-sandbox) - Capability-based shell using kernel-level security primitives.
 - [OpenServ](https://github.com/openserv-labs/sdk) - TypeScript framework for autonomous agents.
