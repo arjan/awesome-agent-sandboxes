@@ -63,6 +63,7 @@ A curated list of **code-execution sandboxing solutions for AI/LLM agents**.
 
 ## Self-hosted / Open Source
 
+- [a13n-envd](https://a13n.dev/docs/a13n-envd/) - A self-hosted execution daemon that confines agent commands with bubblewrap on Linux, Seatbelt on macOS, or experimental MXC on Windows and offers optional HTTPS credential brokering on Linux.
 - [AEGIS](https://github.com/100monkeys-ai/aegis-orchestrator) - Self-hosted orchestrator that runs autonomous agents in isolated, policy-enforced runtimes (Firecracker, Podman or Docker) with deny-by-default policy. AGPL-3.0, pre-alpha.
 - [AgentBox](https://github.com/madarco/agentbox) - Run Claude Code, Codex or any agent in parallel, in isolated boxes that work as you, with your skills, memories and subscription. On your Mac (Docker or VMs) or in the cloud (Hetzner, DigitalOcean, Daytona, Vercel Sandbox, E2B). Git credentials stay on your machine.
 - [AgentFence](https://github.com/haggaishachar/agentfence) - Security testing platform for prompt injection and secret leakage vulnerabilities.
