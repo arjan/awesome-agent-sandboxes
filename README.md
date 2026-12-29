@@ -124,6 +124,7 @@ A curated list of **code-execution sandboxing solutions for AI/LLM agents**.
 - [Cloudbrowser](https://cloudbrowser.tv/) - Hosted Chrome workspaces for agents, with browser-scoped CDP access, Live View, and saved profiles that survive pause and resume.
 - [ComputeSDK](https://www.computesdk.com/) - Universal API across multiple cloud providers with automatic provider detection.
 - [ESNC](https://esnc.me/docs/sandboxes) - Routes agent tasks across providers to isolated Linux containers, nested Docker VMs and persistent Chrome sessions via REST or MCP.
+- [GoodPotato](https://goodpotato.io) - One API and MCP server that runs agent commands in microVM, VM, or container sandboxes and on GPUs across 10 clouds, trying the next cloud if one cannot start the job.
 - [Mobilebox](https://mobilebox.dev/) - Cloud Android phones and iPhone/iPad simulators as sandboxes for agents: install and run APKs, read the screen as elements, tap and type over a REST API or hosted MCP server; parked phones keep app data and logins. [MCP server](https://github.com/mobilebox-dev/mobilebox).
 - [Sandcovery](https://www.sandcovery.com/sandbox-router) - A sandbox router that ranks providers by price, start time or uptime and runs code in the chosen provider's isolated environment.
 - [VibeKit](https://docs.vibekit.sh/) - SDK supporting E2B, Daytona, Modal, and other providers.
