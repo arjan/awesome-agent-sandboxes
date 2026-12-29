@@ -56,7 +56,6 @@ Isolated environments where AI agents run code, from hosted cloud sandboxes to s
 - [Podway](https://podway.io/agent-computer) - Always-on Linux machine for Claude Code; sessions keep running when your laptop is closed, steered from the official Claude apps. Free to start.
 - [Quiet Robot Sandboxes](https://www.quietrobot.ai/sandboxes) - Linux microVMs for AI agents that start in about 0.5 s and resume in about 0.5 s with memory kept, with outbound network rules, an MCP server and commands that can wait for a person's approval.
 - [Riza](https://riza.io/) - Code-execution API on a WebAssembly runtime that starts in under 10 ms, with a self-hosted option.
-- [Runloop](https://www.runloop.ai/) - Fast devboxes with snapshots and repo connections.
 - [Runtime](https://withruntime.com) - Firecracker microVMs with pause and wake that keep memory and processes, snapshots and forks, and an MCP server. [SDK](https://github.com/withruntime/runtime).
 - [Rush](https://getrush.ai) - Runs Claude Code, Codex or OpenCode with each run in its own sandbox with a desktop and browser, started by API, a remote MCP server or a schedule.
 - [Sanbox](https://sanbox.cloud/) - Persistent Firecracker microVM computers for agents in EU data centres: the disk survives a stop, with snapshots, forks, warm pools, deny-by-default egress, and secret proxies that keep API keys out of the VM.
@@ -96,7 +95,6 @@ Isolated environments where AI agents run code, from hosted cloud sandboxes to s
 - [Fence](https://github.com/fencesandbox/fence) - Lightweight CLI sandbox with network and filesystem restrictions using OS-native tools.
 - [FinShield](https://github.com/finogeeks/finsafe) - OS-native sandbox (AppContainer, Seatbelt, bubblewrap) for existing AI agents and their tools; proprietary, free Personal Edition.
 - [Flintlock](https://github.com/liquidmetal-dev/flintlock) - MicroVM lifecycle management backed by containerd for building higher-level solutions.
-- [keyless-agent](https://github.com/yashgupta-11/keyless-agent) - Runs a coding agent under macOS Seatbelt or Linux bubblewrap with placeholder API keys in its environment, while a local HTTPS proxy outside the sandbox inserts the real keys only for each key's scoped hosts; the sandbox keeps the agent out of the key vault rather than isolating the whole machine.
 - [Kuasar Sandbox](https://github.com/kuasar-sandbox/kuasar-sandbox) - Self-hosted Linux microVM sandboxes for AI agents with stateful pause/resume and on-demand checkpoint loading.
 - [Kubernetes Agent Sandbox](https://github.com/kubernetes-sigs/agent-sandbox) - Kubernetes APIs with pluggable isolation backends (gVisor/Kata) for secure agent workloads at scale.
 - [Landrun](https://github.com/Zouuup/landrun) - Landlock-based sandboxing without root.
