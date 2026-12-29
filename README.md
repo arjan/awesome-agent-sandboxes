@@ -80,6 +80,7 @@ Isolated environments where AI agents run code, from hosted cloud sandboxes to s
 - [boxfork](https://github.com/mvplab-ai/boxfork) - Self-hosted sandbox service for AI agents: one binary, gVisor-isolated CPU and GPU sandboxes with snapshot, fork and reset. Apache-2.0.
 - [BoxLite](https://github.com/boxlite-ai/boxlite) - Embed a microVM runtime in an application to run agent-generated code on your own hardware.
 - [BunkerVM](https://github.com/ashishgituser/bunkervm) - Firecracker microVMs that record each command, rewind to any step, and compare agent runs.
+- [Cantainer](https://github.com/cantainer/cantainer) - Experimental rootless sandbox for agent tools and MCP servers using Linux Landlock and seccomp (and experimental macOS Seatbelt), with per-executable permissions and signed OCI packages.
 - [Capka](https://github.com/LyoSU/capka) - Multi-user agent workspace where each chat or project gets its own Docker Linux sandbox and file storage, and the controller talks to Docker only through a socket proxy. AGPL-3.0.
 - [Casama](https://github.com/casama-ai/casama) - Self-hostable AI teammates with Docker computers (optional gVisor) whose route to the internet is an egress proxy that blocks private ranges. Computer image and proxy are open source; the server engine is closed.
 - [Cleat](https://github.com/cleatdev/cleat) - CLI that runs Claude Code with permissions off in a per-project Docker container, with host credentials kept out by default.
