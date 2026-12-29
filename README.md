@@ -2,6 +2,8 @@
 
 Isolated environments where AI agents run code, from hosted cloud sandboxes to self-hosted runtimes.
 
+To compare the better-known ones by isolation, hosting, license and free tier, see [the comparison table](COMPARISON.md).
+
 ## Contents
 
 - [Cloud](#cloud)
@@ -13,7 +15,7 @@ Isolated environments where AI agents run code, from hosted cloud sandboxes to s
 - [Agent37](https://www.agent37.com) - Persistent cloud sandboxes and full Linux VMs with their own kernel, Docker and a desktop (up to 8 vCPU and 64 GB), that sleep when idle and wake on the next request, with backups and a plain HTTPS/JSON API.
 - [AgentSpaces](https://agent-spaces.eu) - Your project is the constant. AI agents evolve. Switch between Mistral Vibe, Claude Code, and Codex in the same workspace, keep your code in Git, and deploy your apps with built-in hosting.
 - [bead](https://bead.run) - Cloud Linux microVMs for AI agents, with an E2B-compatible API, snapshots, forks and pause/resume.
-- [Beam](https://docs.beam.cloud/v2/sandbox/overview) - Disposable sandboxes for agent code with CPUs, GPUs and snapshots; its runtime is open source (AGPL-3.0).
+- [Beam](https://docs.beam.cloud/v2/sandbox/overview) - Disposable sandboxes for agent code with CPUs, GPUs and snapshots.
 - [Blaxel](https://docs.blaxel.ai/Sandboxes/Overview) - MicroVM sandboxes that resume in about 25 ms, with snapshotted filesystems and dedicated outbound IPs; acquired by Baseten in 2026.
 - [BlinkVM](https://blinkvm.dev/sandboxes/) - Firecracker microVM sandboxes for AI agents with an E2B-compatible API, pause/resume and an MCP server; the engine is open source (AGPL-3.0) and self-hostable.
 - [BlueRock Agent Sandbox](https://www.bluerock.io/) - Commercial sandbox with full MCP visibility and action-level tracing.
@@ -21,10 +23,12 @@ Isolated environments where AI agents run code, from hosted cloud sandboxes to s
 - [boxd](https://boxd.sh) - Persistent KVM microVMs for coding agents, each with its own kernel, Docker and an HTTPS URL, that fork while running, hibernate when idle and wake on the next request, with egress allowlists, a CLI and Python/TypeScript SDKs.
 - [briq](https://briq.cloud) - Firecracker microVM sandboxes and the services next to them (PostgreSQL, Redis, any OCI image), with a remote MCP server, REST API, CLI, and TypeScript/Python SDKs.
 - [Buddy Sandboxes](https://buddy.works/docs/sandboxes/introduction) - Persistent Ubuntu VMs for coding agents with sudo, Docker inside, snapshots, public endpoints and no default timeout; Claude Code preinstalled. [SDK](https://github.com/buddy/sandbox-sdk).
+- [Cloudflare Sandbox](https://developers.cloudflare.com/sandbox/) - Sandboxes for untrusted code started from a Worker, each instance a microVM with its own kernel; needs the Workers Paid plan.
 - [CloudGPU](https://cloudgpu.app/docs/mcp) - GPU machines for agents: an MCP server and CLI that quote, start a GPU, run a command, save the results and destroy the machine, with per-agent keys whose spending limit and expiry are enforced server-side. [MCP server](https://github.com/cloudgpu-app/cloudgpu-mcp).
 - [CreateOS](https://createos.sh) - MicroVMs with pause-to-snapshot, fork-based branching, and private overlay networking for multi-agent systems. [SDK](https://github.com/NodeOps-app/createos-sandbox-sdk).
 - [Cubicle](https://cubicle.sh) - Full Linux VMs on KVM, each with its own kernel, root and a desktop, that can pause when idle with memory kept and wake on the next request, with forks, memory snapshots, SSH, an HTTP API, a CLI and a TypeScript SDK.
 - [Cubicles](https://cubicles.cloud) - Always-on Ubuntu cloud desktops for agents, with a browser, editor and terminal the owner can watch, instead of a headless sandbox.
+- [Daytona](https://www.daytona.io/docs/en/sandboxes/) - Sandboxes for AI-generated code with SDKs, API and CLI; Linux containers by default, VMs optional.
 - [Deno Sandboxes](https://docs.deno.com/sandbox/) - Millisecond boot times.
 - [Depot Sandboxes](https://depot.dev/docs/sandboxes/overview) - Linux microVMs for coding agents with Docker inside, 2 to 64 vCPUs on x86-64 or ARM64, snapshots, a 24-hour maximum lifetime and a Node.js SDK.
 - [Dory](https://dory.run) - Persistent Debian 13 virtual machines with root, Docker, a Chromium desktop and a hosted MCP server, where a pause keeps memory and running processes (sign-up not open in the EU or UK).
@@ -66,6 +70,7 @@ Isolated environments where AI agents run code, from hosted cloud sandboxes to s
 - [TestMu Embody](https://www.testmuai.com/embody/) - Leases Linux and macOS VMs, iOS Simulators, Android emulators, and real iPhones and Android phones to agents over a hosted MCP server; each machine is wiped when its lease ends.
 - [Uno](https://uno.place/sandboxes/) - Firecracker microVMs for AI agents combining ephemeral Instant VMs (including a keyless air-gapped 30-minute guest sandbox API with `egress_policy: "deny"`) and persistent Linux computers that sleep with memory preserved and wake on incoming requests, plus a hosted [MCP server](https://github.com/bladerz01/uno-mcp).
 - [Uremot](https://uremot.com) - Desktop sandboxes for AI agents: containers with a screen, keyboard and mouse, watched live in the browser. Runs on Uremot Cloud (invitation only for now) or on machines you enroll, driven through a hosted MCP server.
+- [Vercel Sandbox](https://vercel.com/docs/sandbox) - Firecracker microVMs, each with its own kernel, for untrusted code, builds and coding agents.
 - [YepCode Run](https://yepcode.io/) - Serverless JavaScript/Python execution with enterprise-grade sandboxing.
 
 ## Self-hosted / Open Source
@@ -90,7 +95,6 @@ Isolated environments where AI agents run code, from hosted cloud sandboxes to s
 - [cplt](https://github.com/navikt/cplt) - Seatbelt and Landlock sandbox for coding agents, with policy committed to the repository.
 - [CreateOS Sandbox](https://github.com/NodeOps-app/createos-sandbox) - Open-source (Apache-2.0) server behind CreateOS: Firecracker microVMs with snapshot restore, pause/resume/fork, egress allowlists and WireGuard private networks. Runs on Linux hosts with KVM.
 - [CubePod](https://github.com/cubeplexai/cubepod) - Kubernetes-native Kata microVM sandboxes with persistent root and workspace volumes, warm-pool claims, copy-on-write forks, an egress secret vault, and an E2B-compatible API.
-- [Daytona](https://www.daytona.io/docs/en/sandboxes/) - Open-source infrastructure with SDK/CLI.
 - [Enclave](https://github.com/agentfront/enclave) - JavaScript sandbox preventing code injection and prototype pollution.
 - [Fence](https://github.com/fencesandbox/fence) - Lightweight CLI sandbox with network and filesystem restrictions using OS-native tools.
 - [FinShield](https://github.com/finogeeks/finsafe) - OS-native sandbox (AppContainer, Seatbelt, bubblewrap) for existing AI agents and their tools; proprietary, free Personal Edition.
