@@ -123,7 +123,7 @@ A curated list of **code-execution sandboxing solutions for AI/LLM agents**.
 - [ComputeSDK](https://www.computesdk.com/) - Universal API across multiple cloud providers with automatic provider detection.
 - [ESNC](https://esnc.me/docs/sandboxes) - Routes agent tasks across providers to isolated Linux containers, nested Docker VMs and persistent Chrome sessions via REST or MCP.
 - [Mobilebox](https://mobilebox.dev/) - Cloud Android phones and iPhone/iPad simulators as sandboxes for agents: install and run APKs, read the screen as elements, tap and type over a REST API or hosted MCP server; parked phones keep app data and logins. [MCP server](https://github.com/mobilebox-dev/mobilebox).
-- [Sandcovery](https://www.sandcovery.com/) - One API for every sandbox provider, routed by :cheapest, :fastest, or :most-reliable.
+- [Sandcovery](https://www.sandcovery.com/sandbox-router) - A sandbox router that ranks providers by price, start time or uptime and runs code in the chosen provider's isolated environment.
 - [VibeKit](https://docs.vibekit.sh/) - SDK supporting E2B, Daytona, Modal, and other providers.
 - [ViteHub](https://vitehub.dev/docs/agents/sandboxes) - TypeScript sandbox runtime with Cloudflare and Vercel adapters.
 
