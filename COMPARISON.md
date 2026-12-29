@@ -13,7 +13,6 @@ A judgment call from the docs. No type is better than another: each is for a dif
 | 🧱 Building block | Isolation you wire up yourself | Infrastructure people |
 | 📦 Sandbox service | An API or SDK that runs code for you | Developers building agent products |
 | 💻 Agent computer | A persistent machine that keeps state between sessions | Developers running their own agents |
-| 🏢 Team platform | Agents or apps, with people, access and automation | Teams and companies |
 
 ## Isolation rating
 
@@ -41,9 +40,9 @@ A rough guide to how strong the wall around the code is by design. It is not a s
 | 📦 [Morph Cloud](https://cloud.morph.so/docs/documentation/overview) | Developers who branch and snapshot VMs | 🔒🔒🔒<br>VM | Cloud | Closed | [$0 plan, no included credit](https://cloud.morph.so/web/subscribe) |
 | 📦 [Northflank](https://northflank.com/product/sandboxes) | Teams wanting it in their own cloud | 🔒🔒 or 🔒🔒🔒<br>microVM (Cloud Hypervisor) or gVisor | Cloud or your cloud | Closed | [Free plan, card required](https://northflank.com/pricing) |
 | 📦 [Vercel Sandbox](https://vercel.com/docs/sandbox) | Developers building on Vercel | 🔒🔒🔒<br>Firecracker microVM | Cloud | Closed | [5 CPU-hours per month on Hobby](https://vercel.com/docs/sandbox/pricing) |
+| 💻 [AgentSpaces](https://docs.agent-spaces.eu/) | People shipping apps with AI in a company | 🔒🔒🔒<br>Firecracker microVM | Cloud (EU) | Closed | [2-week trial, then from €50/month](https://agent-spaces.eu/pricing) |
 | 💻 [exe.dev](https://exe.dev/docs/what-is-exe) | Individual developers and small teams | 🔒🔒🔒<br>VM | Cloud | Closed | [7-day trial, from $15/month](https://exe.dev/pricing) |
 | 💻 [Sprites](https://docs.sprites.dev/) | Developers who want an agent to keep its machine | 🔒🔒🔒<br>microVM | Cloud | Closed | [$5 usage per month, card required](https://fly.io/pricing/) |
-| 🏢 [AgentSpaces](https://docs.agent-spaces.eu/) | People shipping apps with AI in a company | 🔒🔒🔒<br>Firecracker microVM | Cloud (EU) | Closed | [2-week trial, then from €50/month](https://agent-spaces.eu/pricing) |
 
 ## Open source and source-available (run it yourself)
 
