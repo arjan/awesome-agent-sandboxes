@@ -79,6 +79,7 @@ To compare the better-known ones by isolation, hosting, license and free tier, s
 - [AEGIS](https://github.com/100monkeys-ai/aegis-orchestrator) - Self-hosted orchestrator that runs autonomous agents in isolated, policy-enforced runtimes (Firecracker, Podman or Docker) with deny-by-default policy. AGPL-3.0, pre-alpha.
 - [AgentBox](https://github.com/madarco/agentbox) - Run Claude Code, Codex or any agent in parallel, in isolated boxes that work as you, with your skills, memories and subscription. On your Mac (Docker or VMs) or in the cloud (Hetzner, DigitalOcean, Daytona, Vercel Sandbox, E2B). Git credentials stay on your machine.
 - [AgentFence](https://github.com/haggaishachar/agentfence) - Security testing platform for prompt injection and secret leakage vulnerabilities.
+- [ai-vault](https://github.com/0xStorm1337/ai-vault) - Runs OpenCode, Claude Code or Codex on Apple silicon Macs in per-project Lima VMs stored on an encrypted disk image, or in throwaway Apple `container` microVMs, with API keys held on the host by an allowlisting proxy.
 - [AIO Sandbox](https://github.com/agent-infra/sandbox) - All-in-one container with browser, terminal, VS Code, Jupyter, and MCP.
 - [bashkit4j](https://github.com/tersePrompts/bashkit4j) - In-JVM sandboxed bash: 160+ reimplemented commands on an in-memory VFS, opt-in allowlisted host mounts, zero OS processes — no containers, no VMs (Java 17+).
 - [Bouvet](https://github.com/vrn21/bouvet) - Rust-based sandbox.
