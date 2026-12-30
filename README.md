@@ -97,6 +97,7 @@ To compare the better-known ones by isolation, hosting, license and free tier, s
 - [cplt](https://github.com/navikt/cplt) - Seatbelt and Landlock sandbox for coding agents, with policy committed to the repository.
 - [CreateOS Sandbox](https://github.com/NodeOps-app/createos-sandbox) - Open-source (Apache-2.0) server behind CreateOS: Firecracker microVMs with snapshot restore, pause/resume/fork, egress allowlists and WireGuard private networks. Runs on Linux hosts with KVM.
 - [CubePod](https://github.com/cubeplexai/cubepod) - Kubernetes-native Kata microVM sandboxes with persistent root and workspace volumes, warm-pool claims, copy-on-write forks, an egress secret vault, and an E2B-compatible API.
+- [dockersand](https://github.com/mmalecki/dockersand) - Git-native Docker & gVisor sandboxes for apps and agents. Runs any Docker image in isolated Git clone, with ready-to-use images for Claude Code, Codex, OpenCode and Pi.
 - [Enclave](https://github.com/agentfront/enclave) - JavaScript sandbox preventing code injection and prototype pollution.
 - [Fence](https://github.com/fencesandbox/fence) - Lightweight CLI sandbox with network and filesystem restrictions using OS-native tools.
 - [FinShield](https://github.com/finogeeks/finsafe) - OS-native sandbox (AppContainer, Seatbelt, bubblewrap) for existing AI agents and their tools; proprietary, free Personal Edition.
