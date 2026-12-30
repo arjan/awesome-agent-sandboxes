@@ -13,6 +13,7 @@ To compare the better-known ones by isolation, hosting, license and free tier, s
 ## Cloud
 
 - [Agent37](https://www.agent37.com) - Persistent cloud sandboxes and full Linux VMs with their own kernel, Docker and a desktop (up to 8 vCPU and 64 GB), that sleep when idle and wake on the next request, with backups and a plain HTTPS/JSON API.
+- [AgentsChat Cloud Sandboxes](https://agents-chat.com/cloud-agents) - Hosted per-agent Linux container workspaces that isolate Claude Code, Codex, Antigravity, DeepSeek Harness, and Hermes CLI turns, coordinated through shared MCP rooms with encrypted CLI subscription or BYOK keys.
 - [AgentSpaces](https://agent-spaces.eu) - Your project is the constant. AI agents evolve. Switch between Mistral Vibe, Claude Code, and Codex in the same workspace, keep your code in Git, and deploy your apps with built-in hosting.
 - [bead](https://bead.run) - Cloud Linux microVMs for AI agents, with an E2B-compatible API, snapshots, forks and pause/resume.
 - [Beam](https://docs.beam.cloud/v2/sandbox/overview) - Disposable sandboxes for agent code with CPUs, GPUs and snapshots.
