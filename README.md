@@ -133,6 +133,7 @@ To compare the better-known ones by isolation, hosting, license and free tier, s
 
 ## Others
 
+- [Agent Sandbox Benchmarks](https://agentsandboxbenchmarks.com) - Cost, speed, and reliability benchmarks across 30 AI agent sandbox providers, measured by cost per completed agent task. [Open-source harness](https://github.com/Dedicat-Cloud/yet-another-ai-sandbox-benchmark).
 - [Agents.one Playground](https://agents.one/playground) - Upload Python agents and share public playground links for zero-install testing.
 - [AgentSandboxes](https://agentsandboxes.fyi) - Index of cloud sandbox providers with source-linked specs, prices and a REST API.
 - [airgap](https://github.com/dhruvil-codes/airgap) - MCP server and CLI that runs coding-agent commands in disposable cloud microVMs and offers a separate pull request workflow that checks PR text and changed dependency manifests before testing.
