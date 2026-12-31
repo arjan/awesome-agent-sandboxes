@@ -116,6 +116,7 @@ To compare the better-known ones by isolation, hosting, license and free tier, s
 - [PandaStack](https://github.com/pandastack-io/pandastack-ai) - Firecracker microVM sandboxes that restore a baked snapshot on every create instead of keeping a warm pool, with snapshot and fork, hibernate and wake, persistent volumes and managed PostgreSQL. Apache-2.0, also offered as a hosted cloud.
 - [pctx](https://github.com/portofcontext/pctx) - Execution layer with type-checked Deno sandboxes.
 - [pctx-sandbox](https://github.com/portofcontext/pctx-py-sandbox) - Python decorator for untrusted code.
+- [procbox](https://github.com/vovanmix-oss/procbox) - Zero-Docker OS-native subprocess confinement SDK using Linux Landlock/bubblewrap and macOS Seatbelt with an SSRF-blocking domain proxy and zero working-tree dotfile leaks on SIGKILL.
 - [Project ALICE](https://github.com/Perry2004/project-alice) - Drop an AI agent into a world you composed: runs agents inside a real Linux microVM with a host-side DNS/HTTP/TLS gateway serving a declarative YAML world of fictional sites, files, and simulated external events. MIT.
 - [Rivet Agents](https://github.com/rivet-dev/agents) - Universal API for Claude Code, Codex, OpenCode, and Amp.
 - [SandBase Harness](https://github.com/sandbaseai/sandbase-harness) - Self-hosted agent runtime with per-session Docker and Kubernetes sandboxes, MCP tool permissions, approvals, and audit/replay.
