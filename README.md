@@ -103,6 +103,7 @@ To compare the better-known ones by isolation, hosting, license and free tier, s
 - [Fence](https://github.com/fencesandbox/fence) - Lightweight CLI sandbox with network and filesystem restrictions using OS-native tools.
 - [FinShield](https://github.com/finogeeks/finsafe) - OS-native sandbox (AppContainer, Seatbelt, bubblewrap) for existing AI agents and their tools; proprietary, free Personal Edition.
 - [Flintlock](https://github.com/liquidmetal-dev/flintlock) - MicroVM lifecycle management backed by containerd for building higher-level solutions.
+- [Krate](https://github.com/incyashraj/krate) - Runs the apps an agent writes as WebAssembly components on Wasmtime, on macOS, Windows, Linux or in a browser tab, where each app reaches only the files, network and devices its user allows.
 - [Kuasar Sandbox](https://github.com/kuasar-sandbox/kuasar-sandbox) - Self-hosted Linux microVM sandboxes for AI agents with stateful pause/resume and on-demand checkpoint loading.
 - [Kubernetes Agent Sandbox](https://github.com/kubernetes-sigs/agent-sandbox) - Kubernetes APIs with pluggable isolation backends (gVisor/Kata) for secure agent workloads at scale.
 - [Landrun](https://github.com/Zouuup/landrun) - Landlock-based sandboxing without root.
