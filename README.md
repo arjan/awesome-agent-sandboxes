@@ -128,6 +128,7 @@ To compare the better-known ones by isolation, hosting, license and free tier, s
 - [tiny](https://github.com/tiny-systems/tiny) - Runs the real Claude Code and Codex CLIs as pods on your own Kubernetes, with no Git or cloud credentials in the pod, a hostname egress allow-list, and human-gated actions.
 - [Trustabl Probe](https://github.com/trustabl/agent-network-access-probe) - Runs an agent tool in an OpenShell or Docker sandbox, records the network destinations it reaches, and drafts a least-privilege OpenShell network policy from that evidence.
 - [virtax](https://github.com/boxd-sh/virtax) - Source-available platform for running agent sandboxes on your own servers: KVM microVMs started from OCI images or memory snapshots, with a private network per tenant and egress rules per machine.
+- [VM Bridge](https://github.com/vkpdeveloper/vmbridge) - Self-hosted gateway that runs Claude Code, Codex, OpenCode and T3 Code off your computer, on sandboxes and VMs in your own accounts across 18 providers; isolation is the provider's (gVisor on Agent37, containers on Daytona, full VMs on AWS EC2), repositories can share a VM, and idle VMs sleep until your next message. MIT.
 - [WinBelt](https://github.com/LexianLix/WinBelt) - Windows-native AppContainer sandbox and Rust runtime for coding agents, with snapshot rollback.
 - [Yolobox](https://github.com/finbarr/yolobox) - Docker containers protecting home directory.
 
