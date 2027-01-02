@@ -68,6 +68,7 @@ To compare the better-known ones by isolation, hosting, license and free tier, s
 - [Sandbox0](https://sandbox0.ai) - Managed cloud computers for AI agents with persistent writable RootFS checkpoints, gVisor isolation, and on-demand compute.
 - [shellbox.dev](https://shellbox.dev/) - SSH-accessible Linux boxes.
 - [Sprites](https://fly.io/sprites/) - Persistent Firecracker VMs with exec sessions and checkpoint/restore capabilities.
+- [Tangle Sandbox](https://tangle.tools/sandbox/) - Cloud sandboxes for coding agents that run as Firecracker microVMs or Docker containers, with snapshots, forks, an outbound network allowlist and a USD spending cap per sandbox.
 - [TestMu Embody](https://www.testmuai.com/embody/) - Leases Linux and macOS VMs, iOS Simulators, Android emulators, and real iPhones and Android phones to agents over a hosted MCP server; each machine is wiped when its lease ends.
 - [Uno](https://uno.place/sandboxes/) - Firecracker microVMs for AI agents combining ephemeral Instant VMs (including a keyless air-gapped 30-minute guest sandbox API with `egress_policy: "deny"`) and persistent Linux computers that sleep with memory preserved and wake on incoming requests, plus a hosted [MCP server](https://github.com/bladerz01/uno-mcp).
 - [Uremot](https://uremot.com) - Desktop sandboxes for AI agents: containers with a screen, keyboard and mouse, watched live in the browser. Runs on Uremot Cloud (invitation only for now) or on machines you enroll, driven through a hosted MCP server.
